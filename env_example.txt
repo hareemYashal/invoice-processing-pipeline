@@ -1,0 +1,47 @@
+# Invoice Processing Pipeline - Environment Configuration
+# Copy this file to .env and update the values
+
+# =============================================================================
+# REQUIRED: Reducto API Configuration
+# =============================================================================
+# Get your API key from: https://platform.reducto.ai
+REDUCTO_API_KEY=your_reducto_api_key_here
+
+# =============================================================================
+# Database Configuration (Optional - defaults to SQLite)
+# =============================================================================
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=invoice_processing
+DB_USER=postgres
+DB_PASSWORD=password
+
+# =============================================================================
+# Pipeline Configuration
+# =============================================================================
+# Directory paths (will be created automatically if they don't exist)
+INPUT_DIR=./input
+OUTPUT_DIR=./output
+PROCESSED_DIR=./processed
+ERROR_DIR=./error
+
+# Processing settings
+BATCH_SIZE=10
+MAX_WORKERS=3
+
+# =============================================================================
+# API Configuration
+# =============================================================================
+API_HOST=0.0.0.0
+API_PORT=5000
+
+# =============================================================================
+# Logging Configuration
+# =============================================================================
+LOG_LEVEL=INFO
+LOG_FILE=pipeline.log
+
+# =============================================================================
+# Docker Configuration (if using Docker)
+# =============================================================================
+# REDUCTO_API_KEY=your_api_key_here
